@@ -1,0 +1,29 @@
+Algorithme: Analyse Phrase
+Variables :
+   caractere : caractère
+   longueur, mots, voyelles : entier
+Début
+    Longueur <- 0
+    Mots <- 1
+    Voyelles <- 0
+
+    ecrire "Entrer une phrase qui se termine par un point:"
+    lire caractere
+    TantQue Caractere ≠ '.' Faire
+    Longueur <- Longueur + 1
+    si caractere = ' ' Alors
+        Mots <- Mots + 1
+      Finsi
+    Si caractere = 'a' ou 'e' ou 'i' ou 'o' ou 'u' ou 'y'
+          ou 'A' ou 'E' ou 'I' ou 'O' ou 'U' ou 'Y' Alors
+           voyelles ← voyelles + 1
+      Finsi
+           Lire caractere
+
+   FinTantQue
+
+   Écrire "Longueur :", longueur
+   Écrire "Nombre de mots :", mots
+   Écrire "Nombre de voyelles :", voyelles
+
+Fin
